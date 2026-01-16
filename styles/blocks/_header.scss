@@ -1,0 +1,37 @@
+@use '../utils';
+
+.header {
+
+  &__inner {
+    display: flex;
+    place-content: center center;
+    padding-block: 32px;
+  }
+
+  &__menu-list {
+    display: flex;
+    gap: 155px;
+  }
+
+  &__menu-link {
+    font-family: OpenSans-Regular, sans-serif;
+    font-size: 18px;
+    color: var(--gray-color);
+    text-decoration: none;
+    text-wrap: nowrap;
+
+    @include hover {
+      opacity: 0.8;
+    }
+  }
+
+  &__line {
+    width: stretch;
+    border-bottom: 1px solid var(--gray-color);
+  }
+
+}
+
+.is-active {
+  color: var(--dark-color);
+}

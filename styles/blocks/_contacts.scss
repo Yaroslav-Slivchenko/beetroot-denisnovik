@@ -1,0 +1,40 @@
+.contacts {
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-block: 100px;
+  }
+
+  &__text-wrapper {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    row-gap: 20px;
+    margin-bottom: 60px;
+  }
+
+  &__paragraph {
+    font-family: OpenSans-Regular, sans-serif;
+    font-size: 18px;
+    text-align: center;
+  }
+
+  &__button {
+    margin-bottom: 30px;
+  }
+
+  &__partners {
+    display: flex;
+    column-gap: 50px;
+    margin-bottom: 60px;
+  }
+
+  &__text {
+    font-family: OpenSans-Regular, sans-serif;
+    font-size: 14px;
+    color: var(--gray-color);
+    text-align: center;
+  }
+}

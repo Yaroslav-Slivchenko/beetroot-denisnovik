@@ -1,0 +1,17 @@
+.portfolio {
+  background-color: var(--alt-gray-color);
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-block: 100px;
+    row-gap: 50px;
+  }
+
+  &__image-wrapper {
+    display: flex;
+    flex-direction: column;
+    row-gap: 70px;
+  }
+}

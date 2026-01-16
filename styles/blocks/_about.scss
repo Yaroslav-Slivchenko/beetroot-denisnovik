@@ -1,0 +1,23 @@
+.about {
+  background-color: var(--alt-gray-color);
+
+  &__inner {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-block: 100px;
+    row-gap: 50px;
+  }
+
+  &__paragraph-wrapper {
+    display: flex;
+    flex-direction: column;
+    row-gap: 30px;
+  }
+
+  &__paragraph {
+    font-family: OpenSans-Regular, sans-serif;
+    font-size: 18px;
+    text-align: center;
+  }
+}
