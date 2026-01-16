@@ -37,4 +37,10 @@
     color: var(--gray-color);
     text-align: center;
   }
+
+  &__partners-item {
+    @include hover {
+      opacity: 0.8;
+    }
+  }
 }

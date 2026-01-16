@@ -470,6 +470,16 @@ svg * {
   color: var(--gray-color);
   text-align: center;
 }
+@media (hover: hover) {
+  .contacts__partners-item:hover {
+    opacity: 0.8;
+  }
+}
+@media (hover: none) {
+  .contacts__partners-item:active {
+    opacity: 0.8;
+  }
+}
 
 @media (hover: hover) {
   .button:hover {
