@@ -250,6 +250,10 @@ svg * {
   --container-padding-x: 250px;
 }
 
+body {
+  transition-duration: 0.2s;
+}
+
 .container {
   max-width: calc(var(--container-width) + var(--container-padding-x) * 2);
   padding-inline: var(--container-padding-x);
